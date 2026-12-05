@@ -39,7 +39,7 @@ while True:
         try:
             c_ac.close_acc()
         except ValueError as error:
-            print(error)
+            print(error3)
 
     elif choice1==4:
         print("Exit") 
