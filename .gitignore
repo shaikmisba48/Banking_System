@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+Bank_Accounts
+Bank_Accounts.db
+Bank_Accounts.db-*
+*.sqlite3-query
